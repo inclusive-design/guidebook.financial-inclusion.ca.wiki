@@ -1,0 +1,1 @@
+The Guidebook for Financial Inclusion produces a webpage and a tagged PDF from a single source. This page describes the workflow for PDF production using 11ty and PrinceXML/DocRaptor.
